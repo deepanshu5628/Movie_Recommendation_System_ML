@@ -78,9 +78,8 @@ def save_data(merged_df:pd.DataFrame)->None:
     try:
         logger.debug("started the save_data fxn")
         # make a raw dir if not exist
-        # os.makedirs("Data",exist_ok=True)
         os.makedirs("./data/raw",exist_ok=True)
-        merged_df.to_csv(os.path.join("./Data/raw","raw_df.csv"),index=False)
+        merged_df.to_csv(os.path.join("./data/raw","raw_df.csv"),index=False)
         logger.debug("the df has been saved to data/raw/raw_df.csv")
     except Exception as e:
         logger.error("error occured in save_data fxn")
