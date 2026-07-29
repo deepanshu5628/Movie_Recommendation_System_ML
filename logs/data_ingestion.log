@@ -97,3 +97,95 @@ ConnectionAbortedError: [WinError 10053] An established connection was aborted b
 2026-07-29 16:39:33,748 - data_ingestion - DEBUG - started the save_data fxn
 2026-07-29 16:39:34,522 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
 2026-07-29 16:39:34,522 - data_ingestion - INFO - END of data_ingestion
+2026-07-29 17:20:27,871 - data_ingestion - INFO - START of data_ingestion
+2026-07-29 17:20:27,872 - data_ingestion - DEBUG - inside the load_data fxn
+2026-07-29 17:20:27,872 - data_ingestion - DEBUG - inside the loop
+2026-07-29 17:20:28,350 - data_ingestion - ERROR - error occuered in the loop
+Traceback (most recent call last):
+  File "C:\Users\Deep personal\Desktop\Movie_Recommendation_System_ML\src\data_ingestion.py", line 46, in load_data
+    movies_df=pd.read_csv(movies_url)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\common.py", line 728, in get_handle
+    ioargs = _get_filepath_or_buffer(
+        path_or_buf,
+    ...<3 lines>...
+        storage_options=storage_options,
+    )
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\common.py", line 384, in _get_filepath_or_buffer
+    with urlopen(req_info) as req:
+         ~~~~~~~^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\common.py", line 289, in urlopen
+    return urllib.request.urlopen(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\ProgramData\anaconda3\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\ProgramData\anaconda3\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\ProgramData\anaconda3\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+2026-07-29 17:20:28,368 - data_ingestion - ERROR - failed to compelte the data ingestion pipline
+2026-07-29 17:22:37,072 - data_ingestion - INFO - START of data_ingestion
+2026-07-29 17:22:37,072 - data_ingestion - DEBUG - inside the load_data fxn
+2026-07-29 17:22:37,073 - data_ingestion - DEBUG - inside the loop
+2026-07-29 17:22:38,628 - data_ingestion - ERROR - error occuered in the loop
+Traceback (most recent call last):
+  File "C:\Users\Deep personal\Desktop\Movie_Recommendation_System_ML\src\data_ingestion.py", line 46, in load_data
+    movies_df=pd.read_csv(movies_url)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 626, in _read
+    return parser.read(nrows)
+           ~~~~~~~~~~~^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1923, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        nrows
+        ^^^^^
+    )
+    ^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 234, in read
+    chunks = self._reader.read_low_memory(nrows)
+  File "pandas/_libs/parsers.pyx", line 838, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 905, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 874, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 891, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2061, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 1 fields in line 38, saw 2
+
+2026-07-29 17:22:38,643 - data_ingestion - ERROR - failed to compelte the data ingestion pipline
+2026-07-29 17:23:21,954 - data_ingestion - INFO - START of data_ingestion
+2026-07-29 17:23:21,954 - data_ingestion - DEBUG - inside the load_data fxn
+2026-07-29 17:23:21,954 - data_ingestion - DEBUG - inside the loop
+2026-07-29 17:23:42,279 - data_ingestion - DEBUG - df's has been loaded successfully 
+2026-07-29 17:23:42,279 - data_ingestion - DEBUG - the csv has been added to dict
+2026-07-29 17:23:42,279 - data_ingestion - DEBUG - inside the preprocessing_data fxn
+2026-07-29 17:23:42,374 - data_ingestion - DEBUG - completed the prePrcess
+2026-07-29 17:23:42,374 - data_ingestion - DEBUG - started the save_data fxn
+2026-07-29 17:23:43,034 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
+2026-07-29 17:23:43,035 - data_ingestion - INFO - END of data_ingestion

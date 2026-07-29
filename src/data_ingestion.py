@@ -97,4 +97,4 @@ def main(movie_link:str,credit_link:str):
 
 
 if __name__ =="__main__":
-    main("https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/main/Data/tmdb_5000_movies.csv","https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/main/Data/tmdb_5000_credits.csv")
+    main("https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/pipeline/data_ingestion/Data/tmdb_5000_movies.csv","https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/pipeline/data_ingestion/Data/tmdb_5000_credits.csv")
