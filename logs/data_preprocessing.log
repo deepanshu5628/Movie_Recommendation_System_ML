@@ -35,3 +35,69 @@
 2026-07-21 03:06:29,634 - data_preprocessing - DEBUG - starting of text_processsing fxn
 2026-07-21 03:06:40,247 - data_preprocessing - DEBUG - ending of text_processsing fxn
 2026-07-21 03:06:40,364 - data_preprocessing - INFO - END of data_preprocessing pipeline
+2026-07-29 16:29:27,289 - data_preprocessing - INFO - START of data_preprocessing pipeline
+2026-07-29 16:29:27,289 - data_preprocessing - DEBUG - started of load_Data
+2026-07-29 16:29:27,791 - data_preprocessing - DEBUG - end of load_Data
+2026-07-29 16:29:27,792 - data_preprocessing - DEBUG - starting of data_processing fxn
+2026-07-29 16:29:28,224 - data_preprocessing - DEBUG - column transformation is done
+2026-07-29 16:29:28,230 - data_preprocessing - DEBUG - all the columsn has been merged into summary columns
+2026-07-29 16:29:28,238 - data_preprocessing - DEBUG - final columns has been choosen
+2026-07-29 16:29:28,238 - data_preprocessing - DEBUG - ending of data_processing fxn
+2026-07-29 16:29:28,246 - data_preprocessing - DEBUG - starting of text_processsing fxn
+2026-07-29 16:29:33,904 - data_preprocessing - DEBUG - ending of text_processsing fxn
+2026-07-29 16:29:33,938 - data_preprocessing - INFO - END of data_preprocessing pipeline
+2026-07-29 16:30:48,744 - data_preprocessing - INFO - START of data_preprocessing pipeline
+2026-07-29 16:30:48,744 - data_preprocessing - DEBUG - started of load_Data
+2026-07-29 16:30:49,297 - data_preprocessing - DEBUG - end of load_Data
+2026-07-29 16:30:49,298 - data_preprocessing - DEBUG - starting of data_processing fxn
+2026-07-29 16:30:49,809 - data_preprocessing - DEBUG - column transformation is done
+2026-07-29 16:30:49,816 - data_preprocessing - DEBUG - all the columsn has been merged into summary columns
+2026-07-29 16:30:49,827 - data_preprocessing - DEBUG - final columns has been choosen
+2026-07-29 16:30:49,827 - data_preprocessing - DEBUG - ending of data_processing fxn
+2026-07-29 16:30:49,835 - data_preprocessing - DEBUG - starting of text_processsing fxn
+2026-07-29 16:30:56,770 - data_preprocessing - DEBUG - ending of text_processsing fxn
+2026-07-29 16:30:56,819 - data_preprocessing - INFO - END of data_preprocessing pipeline
+2026-07-29 16:39:57,335 - data_preprocessing - INFO - START of data_preprocessing pipeline
+2026-07-29 16:39:57,336 - data_preprocessing - DEBUG - started of load_Data
+2026-07-29 16:39:57,894 - data_preprocessing - DEBUG - end of load_Data
+2026-07-29 16:39:57,894 - data_preprocessing - DEBUG - starting of data_processing fxn
+2026-07-29 16:39:58,386 - data_preprocessing - DEBUG - column transformation is done
+2026-07-29 16:39:58,393 - data_preprocessing - DEBUG - all the columsn has been merged into summary columns
+2026-07-29 16:39:58,403 - data_preprocessing - DEBUG - final columns has been choosen
+2026-07-29 16:39:58,404 - data_preprocessing - DEBUG - ending of data_processing fxn
+2026-07-29 16:39:58,413 - data_preprocessing - DEBUG - starting of text_processsing fxn
+2026-07-29 16:40:05,069 - data_preprocessing - DEBUG - ending of text_processsing fxn
+2026-07-29 16:40:05,110 - data_preprocessing - INFO - END of data_preprocessing pipeline
+2026-07-29 16:43:33,657 - data_preprocessing - INFO - START of data_preprocessing pipeline
+2026-07-29 16:43:33,658 - data_preprocessing - DEBUG - started of load_Data
+2026-07-29 16:43:34,422 - data_preprocessing - DEBUG - end of load_Data
+2026-07-29 16:43:34,422 - data_preprocessing - DEBUG - starting of data_processing fxn
+2026-07-29 16:43:35,087 - data_preprocessing - DEBUG - column transformation is done
+2026-07-29 16:43:35,094 - data_preprocessing - DEBUG - all the columsn has been merged into summary columns
+2026-07-29 16:43:35,106 - data_preprocessing - DEBUG - final columns has been choosen
+2026-07-29 16:43:35,106 - data_preprocessing - DEBUG - ending of data_processing fxn
+2026-07-29 16:43:35,118 - data_preprocessing - DEBUG - starting of text_processsing fxn
+2026-07-29 16:43:42,660 - data_preprocessing - DEBUG - ending of text_processsing fxn
+2026-07-29 16:43:42,704 - data_preprocessing - INFO - END of data_preprocessing pipeline
+2026-07-29 16:45:55,607 - data_preprocessing - INFO - START of data_preprocessing pipeline
+2026-07-29 16:45:55,608 - data_preprocessing - DEBUG - started of load_Data
+2026-07-29 16:45:56,408 - data_preprocessing - DEBUG - end of load_Data
+2026-07-29 16:45:56,408 - data_preprocessing - DEBUG - starting of data_processing fxn
+2026-07-29 16:45:57,118 - data_preprocessing - DEBUG - column transformation is done
+2026-07-29 16:45:57,126 - data_preprocessing - DEBUG - all the columsn has been merged into summary columns
+2026-07-29 16:45:57,137 - data_preprocessing - DEBUG - final columns has been choosen
+2026-07-29 16:45:57,137 - data_preprocessing - DEBUG - ending of data_processing fxn
+2026-07-29 16:45:57,148 - data_preprocessing - DEBUG - starting of text_processsing fxn
+2026-07-29 16:46:04,883 - data_preprocessing - DEBUG - ending of text_processsing fxn
+2026-07-29 16:46:04,932 - data_preprocessing - INFO - END of data_preprocessing pipeline
+2026-07-29 16:48:03,936 - data_preprocessing - INFO - START of data_preprocessing pipeline
+2026-07-29 16:48:03,937 - data_preprocessing - DEBUG - started of load_Data
+2026-07-29 16:48:04,729 - data_preprocessing - DEBUG - end of load_Data
+2026-07-29 16:48:04,729 - data_preprocessing - DEBUG - starting of data_processing fxn
+2026-07-29 16:48:05,286 - data_preprocessing - DEBUG - column transformation is done
+2026-07-29 16:48:05,293 - data_preprocessing - DEBUG - all the columsn has been merged into summary columns
+2026-07-29 16:48:05,305 - data_preprocessing - DEBUG - final columns has been choosen
+2026-07-29 16:48:05,305 - data_preprocessing - DEBUG - ending of data_processing fxn
+2026-07-29 16:48:05,317 - data_preprocessing - DEBUG - starting of text_processsing fxn
+2026-07-29 16:48:12,743 - data_preprocessing - DEBUG - ending of text_processsing fxn
+2026-07-29 16:48:12,826 - data_preprocessing - INFO - END of data_preprocessing pipeline

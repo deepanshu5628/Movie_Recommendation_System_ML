@@ -2,4 +2,5 @@
 .virtual_documents
 anaconda_projects
 .conda
-Data
+data
+artifacts

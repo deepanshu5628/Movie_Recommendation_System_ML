@@ -51,7 +51,7 @@ def load_data(movies_url:str,credit_url:str)->dict:
         logger.debug("the csv has been added to dict")
         return total_df
     except Exception as e:
-        logger.error("error occuered in the loop")
+        logger.error("error occuered in the loop",exc_info=True)
         raise e
 
 def preprocess_data(total_df:dict)->pd.DataFrame:

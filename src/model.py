@@ -29,6 +29,7 @@ logger.addHandler(file_logger)
 def load_data(file_path:str)->pd.DataFrame:
     try:
         df=pd.read_csv(file_path)
+        df=df.dropna()
         logger.debug("data loaded successfully")
         return df
     except Exception as e :
@@ -46,7 +47,7 @@ def perfrom_tokenization(df:pd.DataFrame,istfidf:bool):
         logger.debug("tfider vectorization technique is applied")
         return vectorizor,vectors
     except Exception as e:
-        logger.error("error in the perform_tokenzation")
+        logger.error("error in the perform_tokenzation",exc_info=True)
         raise
 
 def save_artifact(vectorizor,vectors,file_path)->None:

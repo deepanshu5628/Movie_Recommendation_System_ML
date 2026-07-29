@@ -87,3 +87,109 @@
 2026-07-21 04:00:00,604 - model - DEBUG - tfider vectorization technique is applied
 2026-07-21 04:00:00,722 - model - DEBUG - vectors and vectorizer saved successfully
 2026-07-21 04:00:00,722 - model - INFO - Feature enginerring ended
+2026-07-29 16:29:35,903 - model - INFO - Feature enginerring started
+2026-07-29 16:29:35,933 - model - DEBUG - data loaded successfully
+2026-07-29 16:29:36,060 - model - ERROR - error in the perform_tokenzation
+Traceback (most recent call last):
+  File "C:\Users\Deep personal\Desktop\Movie_Recommendation_System_ML\src\model.py", line 45, in perfrom_tokenization
+    vectors=vectorizor.fit_transform(df["overview"])
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 2105, in fit_transform
+    X = super().fit_transform(raw_documents)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1377, in fit_transform
+    vocabulary, X = self._count_vocab(raw_documents, self.fixed_vocabulary_)
+                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1264, in _count_vocab
+    for feature in analyze(doc):
+                   ~~~~~~~^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 99, in _analyze
+    doc = decoder(doc)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 232, in decode
+    raise ValueError(
+        "np.nan is an invalid document, expected byte or unicode string."
+    )
+ValueError: np.nan is an invalid document, expected byte or unicode string.
+2026-07-29 16:29:36,064 - model - CRITICAL - error in model.py
+2026-07-29 16:43:57,601 - model - INFO - Feature enginerring started
+2026-07-29 16:43:57,666 - model - DEBUG - data loaded successfully
+2026-07-29 16:43:57,882 - model - ERROR - error in the perform_tokenzation
+Traceback (most recent call last):
+  File "C:\Users\Deep personal\Desktop\Movie_Recommendation_System_ML\src\model.py", line 45, in perfrom_tokenization
+    vectors=vectorizor.fit_transform(df["overview"])
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 2105, in fit_transform
+    X = super().fit_transform(raw_documents)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1377, in fit_transform
+    vocabulary, X = self._count_vocab(raw_documents, self.fixed_vocabulary_)
+                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1264, in _count_vocab
+    for feature in analyze(doc):
+                   ~~~~~~~^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 99, in _analyze
+    doc = decoder(doc)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 232, in decode
+    raise ValueError(
+        "np.nan is an invalid document, expected byte or unicode string."
+    )
+ValueError: np.nan is an invalid document, expected byte or unicode string.
+2026-07-29 16:43:57,887 - model - CRITICAL - error in model.py
+2026-07-29 16:44:57,922 - model - INFO - Feature enginerring started
+2026-07-29 16:44:57,982 - model - DEBUG - data loaded successfully
+2026-07-29 16:44:58,207 - model - ERROR - error in the perform_tokenzation
+Traceback (most recent call last):
+  File "C:\Users\Deep personal\Desktop\Movie_Recommendation_System_ML\src\model.py", line 45, in perfrom_tokenization
+    vectors=vectorizor.fit_transform(df["overview"])
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 2105, in fit_transform
+    X = super().fit_transform(raw_documents)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1377, in fit_transform
+    vocabulary, X = self._count_vocab(raw_documents, self.fixed_vocabulary_)
+                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1264, in _count_vocab
+    for feature in analyze(doc):
+                   ~~~~~~~^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 99, in _analyze
+    doc = decoder(doc)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 232, in decode
+    raise ValueError(
+        "np.nan is an invalid document, expected byte or unicode string."
+    )
+ValueError: np.nan is an invalid document, expected byte or unicode string.
+2026-07-29 16:44:58,211 - model - CRITICAL - error in model.py
+2026-07-29 16:48:20,358 - model - INFO - Feature enginerring started
+2026-07-29 16:48:20,425 - model - DEBUG - data loaded successfully
+2026-07-29 16:48:20,711 - model - ERROR - error in the perform_tokenzation
+Traceback (most recent call last):
+  File "C:\Users\Deep personal\Desktop\Movie_Recommendation_System_ML\src\model.py", line 46, in perfrom_tokenization
+    vectors=vectorizor.fit_transform(df["overview"])
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 2105, in fit_transform
+    X = super().fit_transform(raw_documents)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1377, in fit_transform
+    vocabulary, X = self._count_vocab(raw_documents, self.fixed_vocabulary_)
+                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1264, in _count_vocab
+    for feature in analyze(doc):
+                   ~~~~~~~^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 99, in _analyze
+    doc = decoder(doc)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 232, in decode
+    raise ValueError(
+        "np.nan is an invalid document, expected byte or unicode string."
+    )
+ValueError: np.nan is an invalid document, expected byte or unicode string.
+2026-07-29 16:48:20,715 - model - CRITICAL - error in model.py
+2026-07-29 16:50:36,723 - model - INFO - Feature enginerring started
+2026-07-29 16:50:36,817 - model - DEBUG - data loaded successfully
+2026-07-29 16:50:37,207 - model - DEBUG - tfider vectorization technique is applied
+2026-07-29 16:50:37,384 - model - DEBUG - vectors and vectorizer saved successfully
+2026-07-29 16:50:37,385 - model - INFO - Feature enginerring ended
+2026-07-29 16:54:16,470 - model - INFO - Feature enginerring started
+2026-07-29 16:54:16,517 - model - DEBUG - data loaded successfully
+2026-07-29 16:54:17,016 - model - DEBUG - tfider vectorization technique is applied
+2026-07-29 16:54:17,230 - model - DEBUG - vectors and vectorizer saved successfully
+2026-07-29 16:54:17,230 - model - INFO - Feature enginerring ended
