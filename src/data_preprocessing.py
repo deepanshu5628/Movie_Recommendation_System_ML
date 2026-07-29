@@ -165,7 +165,7 @@ def save_data(df:pd.DataFrame,file_path:str,file_name:str)->None:
 def main():
     try:
         logger.info("START of data_preprocessing pipeline")
-        df=load_data("./Data/raw/raw_df.csv")
+        df=load_data("./data/raw/raw_df.csv")
         df=data_processing(df)
         df=text_processing(df)
         save_data(df,"./data/processed","processed.csv")
