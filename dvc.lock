@@ -44,8 +44,8 @@ stages:
     deps:
     - path: src/data_ingestion.py
       hash: md5
-      md5: fdc3fd3c7856a93cd09be26fbe5b13f6
-      size: 3522
+      md5: 949aaa4175b8eddd007a8c57ca9e66aa
+      size: 3560
     outs:
     - path: data/raw/raw_df.csv
       hash: md5
