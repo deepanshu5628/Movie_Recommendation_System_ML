@@ -1,3 +1,6 @@
 .ipynb_checkpoints
 .virtual_documents
 anaconda_projects
+.conda
+data
+artifacts

@@ -1,0 +1,69 @@
+schema: '2.0'
+stages:
+  model:
+    cmd: python src/model.py
+    deps:
+    - path: data/processed/processed.csv
+      hash: md5
+      md5: 5fbd3a131c1e2ffc198f49e1cc376f70
+      size: 1615015
+    - path: src/model.py
+      hash: md5
+      md5: 6fecd0f0cfa5e76d2421039b87c26277
+      size: 2501
+    outs:
+    - path: artifacts/vectorizor.joblib
+      hash: md5
+      md5: 64a9cd3b649bb59893db3504976b89ce
+      size: 185290
+    - path: artifacts/vectors.joblib
+      hash: md5
+      md5: a2e264693613bfbdd6404da8b6305c4b
+      size: 1690763
+  recommend:
+    cmd: python src/recomenned.py
+    deps:
+    - path: artifacts/vectorizor.joblib
+      hash: md5
+      md5: 64a9cd3b649bb59893db3504976b89ce
+      size: 185290
+    - path: artifacts/vectors.joblib
+      hash: md5
+      md5: a2e264693613bfbdd6404da8b6305c4b
+      size: 1690763
+    - path: data/processed/processed.csv
+      hash: md5
+      md5: 5fbd3a131c1e2ffc198f49e1cc376f70
+      size: 1615015
+    - path: src/recomenned.py
+      hash: md5
+      md5: 8d069a912da511f96bc269722caafb30
+      size: 2649
+  data_ingestion:
+    cmd: python src/data_ingestion.py
+    deps:
+    - path: src/data_ingestion.py
+      hash: md5
+      md5: fdc3fd3c7856a93cd09be26fbe5b13f6
+      size: 3522
+    outs:
+    - path: data/raw/raw_df.csv
+      hash: md5
+      md5: 19b0f69d01b296e6ce9cc3fceb335e04
+      size: 43115303
+  data_pre_processing:
+    cmd: python src/data_preprocessing.py
+    deps:
+    - path: data/raw/raw_df.csv
+      hash: md5
+      md5: 19b0f69d01b296e6ce9cc3fceb335e04
+      size: 43115303
+    - path: src/data_preprocessing.py
+      hash: md5
+      md5: 8dcea957699737768d981516f12bb285
+      size: 5718
+    outs:
+    - path: data/processed/processed.csv
+      hash: md5
+      md5: 5fbd3a131c1e2ffc198f49e1cc376f70
+      size: 1615015

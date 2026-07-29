@@ -156,7 +156,7 @@ def text_processing(df:pd.DataFrame)->pd.DataFrame:
 def save_data(df:pd.DataFrame,file_path:str,file_name:str)->None:
     try:
         os.makedirs(file_path,exist_ok=True)
-        df.to_csv(os.path.join(file_path,file_name))
+        df.to_csv(os.path.join(file_path,file_name),index=False)
         logging.debug("csv has been saved successfully")
     except Exception as e:
         logger.error("error in saving data")
@@ -165,7 +165,7 @@ def save_data(df:pd.DataFrame,file_path:str,file_name:str)->None:
 def main():
     try:
         logger.info("START of data_preprocessing pipeline")
-        df=load_data("./Data/raw/raw_df.csv")
+        df=load_data("./data/raw/raw_df.csv")
         df=data_processing(df)
         df=text_processing(df)
         save_data(df,"./data/processed","processed.csv")

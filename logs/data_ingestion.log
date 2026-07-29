@@ -19,3 +19,81 @@
 2026-07-20 18:11:42,147 - data_ingestion - INFO - END of data_ingestion
 2026-07-20 18:44:40,893 - data_preprocessing - INFO - START of data_preprocessing pipeline
 2026-07-20 18:44:40,893 - data_preprocessing - INFO - END of data_preprocessing pipeline
+2026-07-29 16:25:19,518 - data_ingestion - INFO - START of data_ingestion
+2026-07-29 16:25:19,518 - data_ingestion - DEBUG - inside the load_data fxn
+2026-07-29 16:25:19,518 - data_ingestion - DEBUG - inside the loop
+2026-07-29 16:25:22,332 - data_ingestion - ERROR - error occuered in the loop
+2026-07-29 16:25:22,333 - data_ingestion - ERROR - failed to compelte the data ingestion pipline
+2026-07-29 16:27:19,607 - data_ingestion - INFO - START of data_ingestion
+2026-07-29 16:27:19,608 - data_ingestion - DEBUG - inside the load_data fxn
+2026-07-29 16:27:19,608 - data_ingestion - DEBUG - inside the loop
+2026-07-29 16:29:23,738 - data_ingestion - DEBUG - df's has been loaded successfully 
+2026-07-29 16:29:23,739 - data_ingestion - DEBUG - the csv has been added to dict
+2026-07-29 16:29:23,739 - data_ingestion - DEBUG - inside the preprocessing_data fxn
+2026-07-29 16:29:23,834 - data_ingestion - DEBUG - completed the prePrcess
+2026-07-29 16:29:23,835 - data_ingestion - DEBUG - started the save_data fxn
+2026-07-29 16:29:24,425 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
+2026-07-29 16:29:24,425 - data_ingestion - INFO - END of data_ingestion
+2026-07-29 16:36:16,301 - data_ingestion - INFO - START of data_ingestion
+2026-07-29 16:36:16,302 - data_ingestion - DEBUG - inside the load_data fxn
+2026-07-29 16:36:16,302 - data_ingestion - DEBUG - inside the loop
+2026-07-29 16:38:07,140 - data_ingestion - ERROR - error occuered in the loop
+2026-07-29 16:38:07,152 - data_ingestion - ERROR - failed to compelte the data ingestion pipline
+2026-07-29 16:38:41,509 - data_ingestion - INFO - START of data_ingestion
+2026-07-29 16:38:41,510 - data_ingestion - DEBUG - inside the load_data fxn
+2026-07-29 16:38:41,510 - data_ingestion - DEBUG - inside the loop
+2026-07-29 16:39:22,631 - data_ingestion - ERROR - error occuered in the loop
+Traceback (most recent call last):
+  File "C:\Users\Deep personal\Desktop\Movie_Recommendation_System_ML\src\data_ingestion.py", line 47, in load_data
+    credit_df=pd.read_csv(credit_url)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\common.py", line 728, in get_handle
+    ioargs = _get_filepath_or_buffer(
+        path_or_buf,
+    ...<3 lines>...
+        storage_options=storage_options,
+    )
+  File "C:\ProgramData\anaconda3\Lib\site-packages\pandas\io\common.py", line 389, in _get_filepath_or_buffer
+    reader = BytesIO(req.read())
+                     ~~~~~~~~^^
+  File "C:\ProgramData\anaconda3\Lib\http\client.py", line 495, in read
+    s = self._safe_read(self.length)
+  File "C:\ProgramData\anaconda3\Lib\http\client.py", line 642, in _safe_read
+    data = self.fp.read(amt)
+  File "C:\ProgramData\anaconda3\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\ProgramData\anaconda3\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+2026-07-29 16:39:22,826 - data_ingestion - ERROR - failed to compelte the data ingestion pipline
+2026-07-29 16:39:25,502 - data_ingestion - INFO - START of data_ingestion
+2026-07-29 16:39:25,503 - data_ingestion - DEBUG - inside the load_data fxn
+2026-07-29 16:39:25,503 - data_ingestion - DEBUG - inside the loop
+2026-07-29 16:39:33,623 - data_ingestion - DEBUG - df's has been loaded successfully 
+2026-07-29 16:39:33,624 - data_ingestion - DEBUG - the csv has been added to dict
+2026-07-29 16:39:33,624 - data_ingestion - DEBUG - inside the preprocessing_data fxn
+2026-07-29 16:39:33,747 - data_ingestion - DEBUG - completed the prePrcess
+2026-07-29 16:39:33,748 - data_ingestion - DEBUG - started the save_data fxn
+2026-07-29 16:39:34,522 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
+2026-07-29 16:39:34,522 - data_ingestion - INFO - END of data_ingestion

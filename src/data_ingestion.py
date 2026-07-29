@@ -51,7 +51,7 @@ def load_data(movies_url:str,credit_url:str)->dict:
         logger.debug("the csv has been added to dict")
         return total_df
     except Exception as e:
-        logger.error("error occuered in the loop")
+        logger.error("error occuered in the loop",exc_info=True)
         raise e
 
 def preprocess_data(total_df:dict)->pd.DataFrame:
@@ -78,9 +78,8 @@ def save_data(merged_df:pd.DataFrame)->None:
     try:
         logger.debug("started the save_data fxn")
         # make a raw dir if not exist
-        # os.makedirs("Data",exist_ok=True)
         os.makedirs("./data/raw",exist_ok=True)
-        merged_df.to_csv(os.path.join("./Data/raw","raw_df.csv"),index=False)
+        merged_df.to_csv(os.path.join("./data/raw","raw_df.csv"),index=False)
         logger.debug("the df has been saved to data/raw/raw_df.csv")
     except Exception as e:
         logger.error("error occured in save_data fxn")
