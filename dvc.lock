@@ -9,32 +9,34 @@ stages:
       size: 1615015
     - path: src/model.py
       hash: md5
-      md5: 7049fc61fb261e3554a5699de12dfadc
-      size: 2890
+      md5: 0e28638bf7fed28f509e8f6f94d30681
+      size: 2962
     params:
       params.yaml:
         model.folder_name: artifacts
         model.input_path: ./data/processed/processed.csv
+        model.isTFIDF: true
+        model.max_features: 4500
     outs:
     - path: artifacts/vectorizor.joblib
       hash: md5
-      md5: 65c251e9656b87fcb3f16b99f08cc760
-      size: 185290
+      md5: 30a46b2a62bac29adee999ed54b00e1d
+      size: 166438
     - path: artifacts/vectors.joblib
       hash: md5
-      md5: a2e264693613bfbdd6404da8b6305c4b
-      size: 1690763
+      md5: 11b33b1e17146daced25d61369036e5a
+      size: 1653403
   recommend:
     cmd: python src/recomenned.py
     deps:
     - path: artifacts/vectorizor.joblib
       hash: md5
-      md5: 65c251e9656b87fcb3f16b99f08cc760
-      size: 185290
+      md5: 30a46b2a62bac29adee999ed54b00e1d
+      size: 166438
     - path: artifacts/vectors.joblib
       hash: md5
-      md5: a2e264693613bfbdd6404da8b6305c4b
-      size: 1690763
+      md5: 11b33b1e17146daced25d61369036e5a
+      size: 1653403
     - path: data/processed/processed.csv
       hash: md5
       md5: 5fbd3a131c1e2ffc198f49e1cc376f70

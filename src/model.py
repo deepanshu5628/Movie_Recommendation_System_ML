@@ -45,13 +45,13 @@ def load_data(file_path:str)->pd.DataFrame:
         logger.error("error in loading data")
         raise
 
-def perfrom_tokenization(df:pd.DataFrame,istfidf:bool):
+def perfrom_tokenization(df:pd.DataFrame,istfidf:bool,max_featuress:int):
     """this takes 2 input dataframe , tfidf==True,bew==False"""
     try:
         if istfidf:
-            vectorizor=TfidfVectorizer(max_features=5000)
+            vectorizor=TfidfVectorizer(max_features=max_featuress)
         else:
-            vectorizor=CountVectorizer(max_features=5000)
+            vectorizor=CountVectorizer(max_features=max_featuress)
         vectors=vectorizor.fit_transform(df["overview"])
         logger.debug("tfider vectorization technique is applied")
         return vectorizor,vectors
@@ -75,7 +75,7 @@ def main():
         logger.info("Feature enginerring started")
         params=load_yaml("params.yaml")["model"]
         df=load_data(params["input_path"])
-        vectorizor,vectors=perfrom_tokenization(df,True)
+        vectorizor,vectors=perfrom_tokenization(df,params["isTFIDF"],params["max_features"])
         save_artifact(vectorizor,vectors,params["folder_name"])
         logger.info("Feature enginerring ended")
     except Exception as e:

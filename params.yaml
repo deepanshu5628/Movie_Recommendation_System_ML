@@ -10,6 +10,8 @@ data_preprocessing:
 model:
   input_path: "./data/processed/processed.csv"
   folder_name: "artifacts"
+  max_features: 4500
+  isTFIDF: True
 
 recommend:
   input_path: "./data/processed/processed.csv"
