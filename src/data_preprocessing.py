@@ -11,6 +11,7 @@ from nltk.tokenize import word_tokenize #to token all the words
 from nltk.stem import PorterStemmer #for perfrom stemming/lemization
 import json
 import joblib
+import yaml
 
 
 # make the log dir if not exist
@@ -105,7 +106,16 @@ def _crew_process(text):
 def _convert_list_to_str(given_list):
     return " ".join(given_list)
 
-
+def load_yaml(file_path:str):
+    """load the params from the yaml file  """
+    try:
+        with open(file_path,"r") as file:
+            params=yaml.safe_load(file)
+            logger.debug("yaml file has been loaded successfully")
+            return params
+    except Exception as e:
+        logger.error("error in loading yaml file", exc_info=True)
+        raise e
 
 def load_data(path:str)->pd.DataFrame:
     """load the data from csv"""
@@ -165,10 +175,11 @@ def save_data(df:pd.DataFrame,file_path:str,file_name:str)->None:
 def main():
     try:
         logger.info("START of data_preprocessing pipeline")
-        df=load_data("./data/raw/raw_df.csv")
+        params=load_yaml("params.yaml")["data_preprocessing"]
+        df=load_data(params["input_path"])
         df=data_processing(df)
         df=text_processing(df)
-        save_data(df,"./data/processed","processed.csv")
+        save_data(df,params["output_path"],params["file_name"])
         logger.info("END of data_preprocessing pipeline")
     except Exception as e:
         logger.error("error in data_preprocessing pipeline")

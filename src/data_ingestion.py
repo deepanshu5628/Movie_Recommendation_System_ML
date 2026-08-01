@@ -2,6 +2,7 @@ import logging
 import sys
 import os
 import pandas as pd
+import yaml
 
 # write the code such that if a log folder doeesn't exist it gets created. 
 log_folder_name="logs"
@@ -34,7 +35,17 @@ file_handler.setFormatter(log_formatter)
 logger.addHandler(console_handler)
 logger.addHandler(file_handler)
 
-
+# load the pararms from params.yaml
+def load_yaml(file_path:str):
+    try:
+        """load the params.yaml"""
+        with open(file_path,"r") as file:
+            pararms=yaml.safe_load(file)
+            logger.info("loaded the params from params.yaml files")
+            return pararms
+    except Exception as e:
+        logger.error("error occured in loading the params.yaml",exc_info=True)
+        raise e
 # load the data
 def load_data(movies_url:str,credit_url:str)->dict:
     """ load the data """
@@ -85,9 +96,12 @@ def save_data(merged_df:pd.DataFrame)->None:
         logger.error("error occured in save_data fxn")
         raise
 
-def main(movie_link:str,credit_link:str):
+def main():
     try:
         logger.info("START of data_ingestion")
+        params=load_yaml("params.yaml")
+        movie_link=params["data_ingestion"]["movie_link"]
+        credit_link=params["data_ingestion"]["credit_link"]
         total_df=load_data(movie_link,credit_link)
         merged_df=preprocess_data(total_df)
         save_data(merged_df)
@@ -97,4 +111,4 @@ def main(movie_link:str,credit_link:str):
 
 
 if __name__ =="__main__":
-    main("https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/pipeline/data_ingestion/Data/tmdb_5000_movies.csv","https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/pipeline/data_ingestion/Data/tmdb_5000_credits.csv")
+    main()

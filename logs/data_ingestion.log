@@ -189,3 +189,58 @@ pandas.errors.ParserError: Error tokenizing data. C error: Expected 1 fields in 
 2026-07-29 17:23:42,374 - data_ingestion - DEBUG - started the save_data fxn
 2026-07-29 17:23:43,034 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
 2026-07-29 17:23:43,035 - data_ingestion - INFO - END of data_ingestion
+2026-08-01 13:57:44,784 - data_ingestion - INFO - START of data_ingestion
+2026-08-01 13:57:44,786 - data_ingestion - INFO - loaded the params from params.yaml files
+2026-08-01 13:57:44,787 - data_ingestion - DEBUG - inside the load_data fxn
+2026-08-01 13:57:44,787 - data_ingestion - DEBUG - inside the loop
+2026-08-01 13:57:59,943 - data_ingestion - DEBUG - df's has been loaded successfully 
+2026-08-01 13:57:59,943 - data_ingestion - DEBUG - the csv has been added to dict
+2026-08-01 13:57:59,943 - data_ingestion - DEBUG - inside the preprocessing_data fxn
+2026-08-01 13:58:00,034 - data_ingestion - DEBUG - completed the prePrcess
+2026-08-01 13:58:00,034 - data_ingestion - DEBUG - started the save_data fxn
+2026-08-01 13:58:00,671 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
+2026-08-01 13:58:00,671 - data_ingestion - INFO - END of data_ingestion
+2026-08-01 13:58:32,270 - data_ingestion - INFO - START of data_ingestion
+2026-08-01 13:58:32,271 - data_ingestion - INFO - loaded the params from params.yaml files
+2026-08-01 13:58:32,271 - data_ingestion - DEBUG - inside the load_data fxn
+2026-08-01 13:58:32,271 - data_ingestion - DEBUG - inside the loop
+2026-08-01 13:58:43,915 - data_ingestion - DEBUG - df's has been loaded successfully 
+2026-08-01 13:58:43,915 - data_ingestion - DEBUG - the csv has been added to dict
+2026-08-01 13:58:43,915 - data_ingestion - DEBUG - inside the preprocessing_data fxn
+2026-08-01 13:58:44,006 - data_ingestion - DEBUG - completed the prePrcess
+2026-08-01 13:58:44,007 - data_ingestion - DEBUG - started the save_data fxn
+2026-08-01 13:58:44,634 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
+2026-08-01 13:58:44,634 - data_ingestion - INFO - END of data_ingestion
+2026-08-01 14:39:27,266 - data_ingestion - INFO - START of data_ingestion
+2026-08-01 14:39:27,269 - data_ingestion - INFO - loaded the params from params.yaml files
+2026-08-01 14:39:27,269 - data_ingestion - DEBUG - inside the load_data fxn
+2026-08-01 14:39:27,269 - data_ingestion - DEBUG - inside the loop
+2026-08-01 14:39:41,409 - data_ingestion - DEBUG - df's has been loaded successfully 
+2026-08-01 14:39:41,410 - data_ingestion - DEBUG - the csv has been added to dict
+2026-08-01 14:39:41,410 - data_ingestion - DEBUG - inside the preprocessing_data fxn
+2026-08-01 14:39:41,528 - data_ingestion - DEBUG - completed the prePrcess
+2026-08-01 14:39:41,528 - data_ingestion - DEBUG - started the save_data fxn
+2026-08-01 14:39:42,123 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
+2026-08-01 14:39:42,123 - data_ingestion - INFO - END of data_ingestion
+2026-08-01 14:42:22,388 - data_ingestion - INFO - START of data_ingestion
+2026-08-01 14:42:22,391 - data_ingestion - INFO - loaded the params from params.yaml files
+2026-08-01 14:42:22,391 - data_ingestion - DEBUG - inside the load_data fxn
+2026-08-01 14:42:22,392 - data_ingestion - DEBUG - inside the loop
+2026-08-01 14:42:30,899 - data_ingestion - DEBUG - df's has been loaded successfully 
+2026-08-01 14:42:30,899 - data_ingestion - DEBUG - the csv has been added to dict
+2026-08-01 14:42:30,899 - data_ingestion - DEBUG - inside the preprocessing_data fxn
+2026-08-01 14:42:30,988 - data_ingestion - DEBUG - completed the prePrcess
+2026-08-01 14:42:30,988 - data_ingestion - DEBUG - started the save_data fxn
+2026-08-01 14:42:31,574 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
+2026-08-01 14:42:31,574 - data_ingestion - INFO - END of data_ingestion
+2026-08-01 14:51:02,403 - data_ingestion - INFO - START of data_ingestion
+2026-08-01 14:51:02,405 - data_ingestion - INFO - loaded the params from params.yaml files
+2026-08-01 14:51:02,406 - data_ingestion - DEBUG - inside the load_data fxn
+2026-08-01 14:51:02,406 - data_ingestion - DEBUG - inside the loop
+2026-08-01 14:51:16,578 - data_ingestion - DEBUG - df's has been loaded successfully 
+2026-08-01 14:51:16,578 - data_ingestion - DEBUG - the csv has been added to dict
+2026-08-01 14:51:16,579 - data_ingestion - DEBUG - inside the preprocessing_data fxn
+2026-08-01 14:51:16,666 - data_ingestion - DEBUG - completed the prePrcess
+2026-08-01 14:51:16,666 - data_ingestion - DEBUG - started the save_data fxn
+2026-08-01 14:51:17,253 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
+2026-08-01 14:51:17,254 - data_ingestion - INFO - END of data_ingestion

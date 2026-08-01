@@ -1,0 +1,19 @@
+data_ingestion:
+  movie_link: "https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/pipeline/data_ingestion/Data/tmdb_5000_movies.csv"
+  credit_link: "https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/pipeline/data_ingestion/Data/tmdb_5000_credits.csv"
+
+data_preprocessing:
+  input_path: "./data/raw/raw_df.csv"
+  output_path: "./data/processed"
+  file_name: "processed.csv"
+
+model:
+  input_path: "./data/processed/processed.csv"
+  folder_name: "artifacts"
+
+recommend:
+  input_path: "./data/processed/processed.csv"
+  folder_name: "./artifacts"
+  vectorizor_file_name: "vectorizor.joblib"
+  vector_file_name: "vectors.joblib"
+  movie_name: "Spider-Man 3"

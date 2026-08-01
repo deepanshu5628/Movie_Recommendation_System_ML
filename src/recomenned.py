@@ -4,6 +4,7 @@ import pandas as pd
 import os
 import joblib
 from sklearn.metrics.pairwise import cosine_similarity
+import yaml
 
 logger=logging.getLogger("recommend")
 logger.setLevel("DEBUG")
@@ -21,6 +22,16 @@ file_handler.setFormatter(formatter)
 
 logger.addHandler(console_handler)
 logger.addHandler(file_handler)
+
+def load_yaml(file_path:str):
+    try:
+        with open(file_path,"r")as file:
+            params=yaml.safe_load(file)
+            logger.debug("yaml file loaded successfully")
+            return params
+    except Exception as e:
+        logger.error("error in loading the yaml file")
+        raise e
 
 def load_data(file_path:str)->pd.DataFrame:
     try:
@@ -52,7 +63,7 @@ def recommend_movie(movie_name:str,vectorizer,vector,df:pd.DataFrame)->list:
         movie_info=[]
         for item in top_5:
             movie_info.append(df.iloc[item[0]])
-            print(df.iloc[item[0]]["title"])
+            # print(df.iloc[item[0]]["title"])
         return movie_info
     except Exception as e:
         logger.error("error in the main_function")
@@ -61,10 +72,14 @@ def recommend_movie(movie_name:str,vectorizer,vector,df:pd.DataFrame)->list:
 def main():
     try:
         logger.info("recommending started")
-        df=load_data("./data/processed/processed.csv")
-        vectorizer,vector=load_artifact("./artifacts","vectorizor.joblib","vectors.joblib")
-        result=recommend_movie("Spider-Man 3",vectorizer,vector,df)
-        logger.info("recommending ended")
+        params=load_yaml("params.yaml")["recommend"]
+        df=load_data(params["input_path"])
+        vectorizer,vector=load_artifact(params["folder_name"],params["vectorizor_file_name"],params["vector_file_name"])
+        result=recommend_movie(params["movie_name"],vectorizer,vector,df)
+        names=""
+        for name in result:
+            names+=name["title"]+"\n"
+        logger.info(f"recommending ended {names}")
     except Exception as e:
         logger.error("error in main function")
 
