@@ -9,12 +9,16 @@ stages:
       size: 1615015
     - path: src/model.py
       hash: md5
-      md5: 6fecd0f0cfa5e76d2421039b87c26277
-      size: 2501
+      md5: 7049fc61fb261e3554a5699de12dfadc
+      size: 2890
+    params:
+      params.yaml:
+        model.folder_name: artifacts
+        model.input_path: ./data/processed/processed.csv
     outs:
     - path: artifacts/vectorizor.joblib
       hash: md5
-      md5: 64a9cd3b649bb59893db3504976b89ce
+      md5: 65c251e9656b87fcb3f16b99f08cc760
       size: 185290
     - path: artifacts/vectors.joblib
       hash: md5
@@ -25,7 +29,7 @@ stages:
     deps:
     - path: artifacts/vectorizor.joblib
       hash: md5
-      md5: 64a9cd3b649bb59893db3504976b89ce
+      md5: 65c251e9656b87fcb3f16b99f08cc760
       size: 185290
     - path: artifacts/vectors.joblib
       hash: md5
@@ -37,15 +41,28 @@ stages:
       size: 1615015
     - path: src/recomenned.py
       hash: md5
-      md5: 8d069a912da511f96bc269722caafb30
-      size: 2649
+      md5: 3b8a30e1cd2ef56c963e6b1a3b5b05b8
+      size: 3149
+    params:
+      params.yaml:
+        recommend.folder_name: ./artifacts
+        recommend.input_path: ./data/processed/processed.csv
+        recommend.movie_name: Spider-Man 3
+        recommend.vector_file_name: vectors.joblib
+        recommend.vectorizor_file_name: vectorizor.joblib
   data_ingestion:
     cmd: python src/data_ingestion.py
     deps:
     - path: src/data_ingestion.py
       hash: md5
-      md5: 949aaa4175b8eddd007a8c57ca9e66aa
-      size: 3560
+      md5: b11be4c49e28ff146943fd1de54107f7
+      size: 3839
+    params:
+      params.yaml:
+        data_ingestion.credit_link: 
+          https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/pipeline/data_ingestion/Data/tmdb_5000_credits.csv
+        data_ingestion.movie_link: 
+          https://raw.githubusercontent.com/deepanshu5628/Movie_Recommendation_System_ML/refs/heads/pipeline/data_ingestion/Data/tmdb_5000_movies.csv
     outs:
     - path: data/raw/raw_df.csv
       hash: md5
@@ -60,8 +77,13 @@ stages:
       size: 43115303
     - path: src/data_preprocessing.py
       hash: md5
-      md5: 8dcea957699737768d981516f12bb285
-      size: 5718
+      md5: f5be2cd6803003adfa65ca86c4e566ec
+      size: 6176
+    params:
+      params.yaml:
+        data_preprocessing.file_name: processed.csv
+        data_preprocessing.input_path: ./data/raw/raw_df.csv
+        data_preprocessing.output_path: ./data/processed
     outs:
     - path: data/processed/processed.csv
       hash: md5

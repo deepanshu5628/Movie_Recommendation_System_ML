@@ -6,7 +6,7 @@ import numpy as np
 import scipy
 from sklearn.feature_extraction.text import TfidfVectorizer,CountVectorizer
 from sklearn.metrics.pairwise import cosine_similarity  
-
+import yaml
 logger=logging.getLogger("model")
 logger.setLevel("DEBUG")
 
@@ -25,6 +25,15 @@ file_logger.setFormatter(formatter)
 logger.addHandler(console_logger)
 logger.addHandler(file_logger)
 
+def load_yaml(file_path:str):
+    try:
+        with open(file_path,"r") as file:
+            params= yaml.safe_load(file)
+            logger.debug('params has been loadded successfylly')
+            return params
+    except Exception as e:
+        logger.error("error in loading yaml file",exc_info=True)
+        raise e
 
 def load_data(file_path:str)->pd.DataFrame:
     try:
@@ -64,9 +73,10 @@ def save_artifact(vectorizor,vectors,file_path)->None:
 def main():
     try:
         logger.info("Feature enginerring started")
-        df=load_data("./data/processed/processed.csv")
+        params=load_yaml("params.yaml")["model"]
+        df=load_data(params["input_path"])
         vectorizor,vectors=perfrom_tokenization(df,True)
-        save_artifact(vectorizor,vectors,"artifacts")
+        save_artifact(vectorizor,vectors,params["folder_name"])
         logger.info("Feature enginerring ended")
     except Exception as e:
         logger.critical("error in model.py")

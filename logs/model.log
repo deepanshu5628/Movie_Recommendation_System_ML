@@ -198,3 +198,20 @@ ValueError: np.nan is an invalid document, expected byte or unicode string.
 2026-07-29 17:23:55,218 - model - DEBUG - tfider vectorization technique is applied
 2026-07-29 17:23:55,301 - model - DEBUG - vectors and vectorizer saved successfully
 2026-07-29 17:23:55,302 - model - INFO - Feature enginerring ended
+2026-08-01 13:59:10,767 - model - INFO - Feature enginerring started
+2026-08-01 13:59:10,800 - model - DEBUG - data loaded successfully
+2026-08-01 13:59:10,994 - model - DEBUG - tfider vectorization technique is applied
+2026-08-01 13:59:11,081 - model - DEBUG - vectors and vectorizer saved successfully
+2026-08-01 13:59:11,081 - model - INFO - Feature enginerring ended
+2026-08-01 14:42:43,365 - model - INFO - Feature enginerring started
+2026-08-01 14:42:43,368 - model - DEBUG - params has been loadded successfylly
+2026-08-01 14:42:43,397 - model - DEBUG - data loaded successfully
+2026-08-01 14:42:43,609 - model - DEBUG - tfider vectorization technique is applied
+2026-08-01 14:42:43,691 - model - DEBUG - vectors and vectorizer saved successfully
+2026-08-01 14:42:43,691 - model - INFO - Feature enginerring ended
+2026-08-01 14:51:28,814 - model - INFO - Feature enginerring started
+2026-08-01 14:51:28,816 - model - DEBUG - params has been loadded successfylly
+2026-08-01 14:51:28,846 - model - DEBUG - data loaded successfully
+2026-08-01 14:51:29,042 - model - DEBUG - tfider vectorization technique is applied
+2026-08-01 14:51:29,128 - model - DEBUG - vectors and vectorizer saved successfully
+2026-08-01 14:51:29,128 - model - INFO - Feature enginerring ended
