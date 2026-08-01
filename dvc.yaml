@@ -29,6 +29,8 @@ stages:
     params:
       - model.input_path
       - model.folder_name
+      - model.max_features
+      - model.isTFIDF
     outs:
       - artifacts/vectorizor.joblib
       - artifacts/vectors.joblib
