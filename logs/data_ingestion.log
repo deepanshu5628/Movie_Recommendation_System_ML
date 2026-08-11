@@ -244,3 +244,14 @@ pandas.errors.ParserError: Error tokenizing data. C error: Expected 1 fields in 
 2026-08-01 14:51:16,666 - data_ingestion - DEBUG - started the save_data fxn
 2026-08-01 14:51:17,253 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
 2026-08-01 14:51:17,254 - data_ingestion - INFO - END of data_ingestion
+2026-08-01 16:28:03,823 - data_ingestion - INFO - START of data_ingestion
+2026-08-01 16:28:03,826 - data_ingestion - INFO - loaded the params from params.yaml files
+2026-08-01 16:28:03,826 - data_ingestion - DEBUG - inside the load_data fxn
+2026-08-01 16:28:03,827 - data_ingestion - DEBUG - inside the loop
+2026-08-01 16:28:17,550 - data_ingestion - DEBUG - df's has been loaded successfully 
+2026-08-01 16:28:17,551 - data_ingestion - DEBUG - the csv has been added to dict
+2026-08-01 16:28:17,551 - data_ingestion - DEBUG - inside the preprocessing_data fxn
+2026-08-01 16:28:17,689 - data_ingestion - DEBUG - completed the prePrcess
+2026-08-01 16:28:17,689 - data_ingestion - DEBUG - started the save_data fxn
+2026-08-01 16:28:18,874 - data_ingestion - DEBUG - the df has been saved to data/raw/raw_df.csv
+2026-08-01 16:28:18,875 - data_ingestion - INFO - END of data_ingestion

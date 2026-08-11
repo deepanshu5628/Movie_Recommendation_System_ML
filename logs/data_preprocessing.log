@@ -159,3 +159,15 @@
 2026-08-01 14:51:20,928 - data_preprocessing - DEBUG - starting of text_processsing fxn
 2026-08-01 14:51:26,842 - data_preprocessing - DEBUG - ending of text_processsing fxn
 2026-08-01 14:51:26,876 - data_preprocessing - INFO - END of data_preprocessing pipeline
+2026-08-01 16:28:22,821 - data_preprocessing - INFO - START of data_preprocessing pipeline
+2026-08-01 16:28:22,830 - data_preprocessing - DEBUG - yaml file has been loaded successfully
+2026-08-01 16:28:22,831 - data_preprocessing - DEBUG - started of load_Data
+2026-08-01 16:28:23,611 - data_preprocessing - DEBUG - end of load_Data
+2026-08-01 16:28:23,612 - data_preprocessing - DEBUG - starting of data_processing fxn
+2026-08-01 16:28:24,219 - data_preprocessing - DEBUG - column transformation is done
+2026-08-01 16:28:24,225 - data_preprocessing - DEBUG - all the columsn has been merged into summary columns
+2026-08-01 16:28:24,235 - data_preprocessing - DEBUG - final columns has been choosen
+2026-08-01 16:28:24,235 - data_preprocessing - DEBUG - ending of data_processing fxn
+2026-08-01 16:28:24,242 - data_preprocessing - DEBUG - starting of text_processsing fxn
+2026-08-01 16:28:32,077 - data_preprocessing - DEBUG - ending of text_processsing fxn
+2026-08-01 16:28:32,126 - data_preprocessing - INFO - END of data_preprocessing pipeline

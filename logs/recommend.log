@@ -44,3 +44,13 @@ The Amazing Spider-Man 2
 The Amazing Spider-Man
 Superman
 
+2026-08-01 16:28:37,691 - recommend - INFO - recommending started
+2026-08-01 16:28:37,694 - recommend - DEBUG - yaml file loaded successfully
+2026-08-01 16:28:37,724 - recommend - DEBUG - data loaded successfully
+2026-08-01 16:28:37,761 - recommend - DEBUG - fetch the artifacts successfully
+2026-08-01 16:28:37,769 - recommend - INFO - recommending ended Spider-Man
+Spider-Man 2
+The Amazing Spider-Man 2
+The Amazing Spider-Man
+Superman
+

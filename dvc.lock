@@ -20,7 +20,7 @@ stages:
     outs:
     - path: artifacts/vectorizor.joblib
       hash: md5
-      md5: 30a46b2a62bac29adee999ed54b00e1d
+      md5: c4b39b49cf06a0cb62574f78087d53bc
       size: 166438
     - path: artifacts/vectors.joblib
       hash: md5
@@ -31,7 +31,7 @@ stages:
     deps:
     - path: artifacts/vectorizor.joblib
       hash: md5
-      md5: 30a46b2a62bac29adee999ed54b00e1d
+      md5: c4b39b49cf06a0cb62574f78087d53bc
       size: 166438
     - path: artifacts/vectors.joblib
       hash: md5

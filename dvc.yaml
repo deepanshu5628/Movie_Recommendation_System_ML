@@ -1,8 +1,8 @@
 stages:
   data_ingestion:
-    cmd: python src/data_ingestion.py
+    cmd: python src/components/data_ingestion.py
     deps:
-      - src/data_ingestion.py
+      - src/components/data_ingestion.py
     params:
       - data_ingestion.movie_link
       - data_ingestion.credit_link
@@ -10,9 +10,9 @@ stages:
       - data/raw/raw_df.csv
 
   data_pre_processing:
-    cmd: python src/data_preprocessing.py
+    cmd: python src/components/data_preprocessing.py
     deps:
-      - src/data_preprocessing.py
+      - src/components/data_preprocessing.py
       - data/raw/raw_df.csv
     params:
       - data_preprocessing.input_path
@@ -22,9 +22,9 @@ stages:
       - data/processed/processed.csv
 
   model:
-    cmd: python src/model.py
+    cmd: python src/components/model.py
     deps:
-      - src/model.py
+      - src/components/model.py
       - data/processed/processed.csv
     params:
       - model.input_path
@@ -36,9 +36,9 @@ stages:
       - artifacts/vectors.joblib
 
   recommend:
-    cmd: python src/recomenned.py
+    cmd: python src/components/recomenned.py
     deps:
-      - src/recomenned.py
+      - src/components/recomenned.py
       - data/processed/processed.csv
       - artifacts/vectorizor.joblib
       - artifacts/vectors.joblib
